@@ -1,0 +1,20 @@
+{
+  ":status": "200 OK",
+  "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+  "Cf-Cache-Status": "DYNAMIC",
+  "Cf-Ray": "9f3a4d8f39f36154-ORD",
+  "Content-Encoding": "gzip",
+  "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
+  "Content-Type": "application/json",
+  "Date": "Wed, 29 Apr 2026 00:48:47 GMT",
+  "Request-Id": "req_011CaX9DtG7wkz3iX9NAL8mn",
+  "Set-Cookie": "_cfuvid=xsrge7KdnpgGV4rfks5sberm9kh6EgshKBaugj6Fbmg-1777423725.9527862-1.0.1.1-gK.Kkq_1cOP6XteXA9hj8McY8HpNUuj2w2C_DHdY5Xc; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.anthropic.com",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Via": "1.1 google",
+  "X-Client-Request-Id": "21d27838-c07e-4239-bf78-7641047d4bf8",
+  "X-Model-Effective": "claude-opus-4-7",
+  "X-Model-Requested": "claude-opus-4-7",
+  "X-Request-Id": "a3238d70-d768-4716-aef0-acc0ca0a2f31",
+  "X-Robots-Tag": "none",
+  "X-Tars-Id": "186160b0-d3e7-4965-8507-441baae9f9e7"
+}

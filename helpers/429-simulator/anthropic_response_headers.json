@@ -1,0 +1,8 @@
+{
+  "Request-Id": "req_011CcoZkhXNJEVLSZsgj4JLo",
+  "Content-Type": "application/json",
+  "Traceresponse": "00-3ae26868078fdca042439fa6675b9c7e-c7bad52643e2ceaf-01",
+  "X-Should-Retry": "true",
+  "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'"
+}
+

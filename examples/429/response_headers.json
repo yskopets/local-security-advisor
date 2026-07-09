@@ -1,0 +1,11 @@
+{
+  "Date": "Wed, 08 Jul 2026 02:02:55 GMT",
+  "Vary": "Accept-Encoding",
+  "Request-Id": "req_011CcomVxZyC4rygRR6so9Eq",
+  "Content-Type": "application/json",
+  "Traceresponse": "00-c5fe5b64a2ec5b51fee3f22983fd70fa-c72dd311808db1a4-01",
+  "X-Should-Retry": "true",
+  "Content-Encoding": "gzip",
+  "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'"
+}
+

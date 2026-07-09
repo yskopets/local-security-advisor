@@ -1,0 +1,25 @@
+{
+  "X-App": "cli",
+  "Accept": "application/json",
+  "User-Agent": "claude-cli/2.1.204 (external, cli)",
+  "Content-Type": "application/json",
+  "X-Request-Id": "default:017bbe4b-c70c-4e78-9928-a144bff0a82f",
+  "Anthropic-Beta": "claude-code-20250219,oauth-2025-04-20,context-1m-2025-08-07,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,thinking-token-count-2026-05-13,context-management-2025-06-27,prompt-caching-scope-2026-01-05,mid-conversation-system-2026-04-07,extended-cache-ttl-2025-04-11",
+  "Content-Length": "120369",
+  "X-Stainless-Os": "MacOS",
+  "Accept-Encoding": "gzip",
+  "X-Stainless-Arch": "arm64",
+  "X-Stainless-Lang": "js",
+  "Anthropic-Version": "2023-06-01",
+  "X-Router-Gateway-Id": "default-default",
+  "X-Router-Project-Id": "default",
+  "X-Stainless-Runtime": "node",
+  "X-Stainless-Timeout": "60",
+  "X-Stainless-Retry-Count": "4",
+  "X-Anthropic-Messages-Api": "true",
+  "X-Claude-Code-Session-Id": "3e40cb98-5624-44a5-b9fa-b6230292308c",
+  "X-Stainless-Package-Version": "0.94.0",
+  "X-Stainless-Runtime-Version": "v26.3.0",
+  "Anthropic-Dangerous-Direct-Browser-Access": "true"
+}
+
